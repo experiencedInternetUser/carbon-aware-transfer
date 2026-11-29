@@ -1,0 +1,8 @@
+# Keep the checkout bytes used by the frozen 2022 protocol.
+/analog_model.py text eol=lf
+/experiment.py text eol=lf
+/holdout_fr_2022.py text eol=lf
+/transformer_model.py text eol=crlf
+/transformer_experiment.py text eol=crlf
+/results/holdout_fr_2022/protocol.md text eol=lf
+*.pt binary

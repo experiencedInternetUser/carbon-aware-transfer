@@ -1,0 +1,29 @@
+{
+  "risk_limit": 0.05,
+  "files": {
+    "gb_transformer.pt": "e62a6284fea204aafd97461a7ac212e2714b5efeba3f4a3bebf15b4db36c7ffd",
+    "rte-calibration-2022.csv": "6ff82511e573e71939233489ad49a37eb3d5a2db1d57e5291d5db31f25cbeb67",
+    "protocol.md": "c1aaefd3b76a3aa061be9ad158391e93d00e8548336851ac3b6ae0cbbe68fd5c",
+    "holdout_fr_2022.py": "093a7fd68f646a4f5aea217fbee534fcfab3811b792f67ef12d3127fceb6a4fe",
+    "transformer_experiment.py": "af00a374168a2dee90a0bb62013835269ea88c6d664532cc11196bc278937f22",
+    "transformer_model.py": "a7fa9858919beff5504ad585322ac5f55a4aea07a343b44deea2116f92c7f169",
+    "analog_model.py": "cbcc7eb7b131b1a937724b0c7577a226dc0ad2ebdef9c61edc62469285a5cf47",
+    "experiment.py": "bfa0861941b35f2adab93201660fce13e32b01af30a0faab21927fa0820660e0"
+  },
+  "thresholds": {
+    "analogs": {
+      "threshold_g": 3.601672737632955,
+      "n": 55,
+      "shifted": 11,
+      "harmful": 1,
+      "saved_pct": 1.974709856227265
+    },
+    "transformer": {
+      "threshold_g": 3.8797349490511266,
+      "n": 55,
+      "shifted": 11,
+      "harmful": 2,
+      "saved_pct": 1.6282695305733588
+    }
+  }
+}

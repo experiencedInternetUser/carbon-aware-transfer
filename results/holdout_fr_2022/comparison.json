@@ -1,0 +1,9 @@
+{
+  "test_sha256": "9ee532781d476317f70f3c6cefba47ec0ad689e7b226f2fd2511a53c80cdaeb4",
+  "complete_test_hours": 8423,
+  "test_hours": 8424,
+  "n": 1285,
+  "diff_pp": 0.0896390060947023,
+  "lower95_pp": -0.1388633709072727,
+  "upper95_pp": 0.3215416919313632
+}
